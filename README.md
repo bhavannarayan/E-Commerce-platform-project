@@ -1,1 +1,1 @@
-# E-Commerce-platform-projectt
+# E-Commerce-platform-project
